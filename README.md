@@ -14,6 +14,20 @@ Der Schwerpunkt liegt auf der praxisorientierten Weiterbildung in den Bereichen 
 - Projektstatus: In aktiver Entwicklung
 - Umgebung: Privates IT-Lab
 
+
+## Projektdokumentation
+
+| Nr. | Dokumentation | Status |
+|---|---|---|
+| 01 | [Tenant Setup](./01-Tenant-Setup/README.md) | Abgeschlossen |
+| 02 | [Identity Management](./02-Identity-Management/README.md) | Grundlagen umgesetzt |
+| 03 | [Group Management](./03-Group-Management/README.md) | Grundlagen umgesetzt |
+| 04 | [Hyper-V Environment](./04-Hyper-V-Environment/README.md) | Abgeschlossen |
+| 05 | [Device Enrollment](./05-Device-Enrollment/README.md) | Abgeschlossen |
+| 06 | [Device Troubleshooting](./06-Device-Troubleshooting/README.md) | Wird erweitert |
+| 07 | [Intune Management](./07-Intune-Management/README.md) | In aktiver Entwicklung |
+
+
 ## Projektziele
 
 - Aufbau und Administration einer Microsoft-Cloud-Umgebung
